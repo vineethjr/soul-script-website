@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soul Script — Made with Heart, Wrapped in Soul</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       CUSTOM CURSOR
+  ═══════════════════════════════════════════ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ═══════════════════════════════════════════
+       OFFER BANNER
+  ═══════════════════════════════════════════ -->
+  <div class="offer-banner" id="offerBanner">
+    <span>🎉 Flat 20% OFF on all Hampers &nbsp;·&nbsp; Use code: <strong>SOUL20</strong> &nbsp;·&nbsp; Free delivery above ₹999 🎁</span>
+    <button class="banner-close" onclick="document.getElementById('offerBanner').style.display='none'">✕</button>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">✦</span>
+      <div>
+        <span class="logo-text">Soul Script</span>
+        <span class="logo-sub">by VJR Associates</span>
+      </div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#products" class="nav-link">Gifts</a></li>
+      <li><a href="#about" class="nav-link">Our Story</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartBtn" onclick="toggleCart()">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content reveal">
+      <p class="hero-eyebrow">✦ Premium Gifting Experience</p>
+      <h1 class="hero-title">
+        Made with <em>Heart</em>,<br />Wrapped in <em>Soul</em>
+      </h1>
+      <p class="hero-subtitle">Curated gifts that tell stories. Every box is a love letter waiting to be opened.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary ripple">Explore Gifts</a>
+        <a href="#about" class="btn btn-ghost">Our Story →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>2000+</strong><span>Happy Hearts</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>50+</strong><span>Gift Collections</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>⭐ 4.9</strong><span>Rated</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-card-float">
+        <div class="floating-card card-1">
+          <span>🎁</span><p>Birthday Specials</p>
+        </div>
+        <div class="floating-card card-2">
+          <span>💝</span><p>Anniversary</p>
+        </div>
+        <div class="floating-card card-3">
+          <span>✨</span><p>Just Because</span>
+        </div>
+        <div class="hero-gift-box">
+          <div class="gift-ribbon-h"></div>
+          <div class="gift-ribbon-v"></div>
+          <div class="gift-bow">🎀</div>
+          <p>Every gift, a<br/><em>memory forever</em></p>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       MARQUEE STRIP
+  ═══════════════════════════════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>✦ Handcrafted with love</span>
+      <span>✦ Premium packaging</span>
+      <span>✦ Same-day delivery</span>
+      <span>✦ Custom messages</span>
+      <span>✦ Eco-friendly wrapping</span>
+      <span>✦ Personalized gifts</span>
+      <span>✦ Handcrafted with love</span>
+      <span>✦ Premium packaging</span>
+      <span>✦ Same-day delivery</span>
+      <span>✦ Custom messages</span>
+      <span>✦ Eco-friendly wrapping</span>
+      <span>✦ Personalized gifts</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       CATEGORIES
+  ═══════════════════════════════════════════ -->
+  <section class="categories-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Browse by Occasion</p>
+        <h2 class="section-title">What are you celebrating?</h2>
+      </div>
+      <div class="categories-grid" id="categoriesGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PRODUCTS SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Our Curated Collection</p>
+        <h2 class="section-title">Gifts that speak from the soul</h2>
+        <p class="section-desc">Every piece is chosen with intention. Every wrap, a warm embrace.</p>
+      </div>
+
+      <!-- Filter tabs -->
+      <div class="filter-tabs reveal" id="filterTabs">
+        <button class="filter-btn active ripple" data-filter="All">All Gifts</button>
+        <!-- More filter buttons added by JS -->
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PROMO BANNER
+  ═══════════════════════════════════════════ -->
+  <section class="promo-section reveal">
+    <div class="promo-inner">
+      <div class="promo-content">
+        <p class="promo-eyebrow">Limited Time</p>
+        <h2 class="promo-title">🎉 Flat 20% OFF<br/>on all Hampers</h2>
+        <p class="promo-desc">Use code <strong>SOUL20</strong> at checkout. Valid till stocks last.</p>
+        <a href="#products" class="btn btn-light ripple">Shop Now</a>
+      </div>
+      <div class="promo-visual">
+        <div class="promo-orbs">
+          <div class="p-orb p-orb-1"></div>
+          <div class="p-orb p-orb-2"></div>
+        </div>
+        <div class="promo-gift">🎁</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════════ -->
+  <section class="testimonials-section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Love Notes</p>
+        <h2 class="section-title">What our customers say</h2>
+      </div>
+      <div class="testimonials-grid" id="testimonialsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT / STORY
+  ═══════════════════════════════════════════ -->
+  <section class="story-section">
+    <div class="container story-inner">
+      <div class="story-text reveal">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Born from a belief that<br/><em>every gift tells a story</em></h2>
+        <p>Soul Script was born from a simple belief — that the right gift can say what words often can't. We curate, craft, and wrap each hamper with the kind of care you'd give your closest person.</p>
+        <p>From birthdays to anniversaries, celebrations to just-because moments — we help you show up with warmth, always.</p>
+        <a href="#products" class="btn btn-primary ripple">Start Gifting</a>
+      </div>
+      <div class="story-visual reveal">
+        <div class="story-card">
+          <div class="story-icon">🌸</div>
+          <h3>Handcrafted</h3>
+          <p>Every box is curated by hand with love and intention.</p>
+        </div>
+        <div class="story-card">
+          <div class="story-icon">💌</div>
+          <h3>Personal Touch</h3>
+          <p>Add a heartfelt message with every gift.</p>
+        </div>
+        <div class="story-card">
+          <div class="story-icon">🎀</div>
+          <h3>Premium Wrap</h3>
+          <p>Luxurious packaging that delights before it's even opened.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════════ -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h2 class="section-title">We'd love to hear from you</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <span>📱</span>
+          <h3>WhatsApp Us</h3>
+          <!-- ⚙️ EDIT: Replace with your WhatsApp number -->
+          <a href="https://wa.me/919847554089" target="_blank" class="btn btn-primary ripple">Chat on WhatsApp</a>
+        </div>
+        <div class="contact-card reveal">
+          <span>📸</span>
+          <h3>Follow us</h3>
+          <p>@soulscript.gifts</p>
+        </div>
+        <div class="contact-card reveal">
+          <span>📧</span>
+          <h3>Email Us</h3>
+          <!-- ⚙️ EDIT: Replace with your email -->
+          <p>hello@soulscript.in</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">✦</span>
+        <div>
+          <span class="logo-text">Soul Script</span>
+          <span class="logo-sub">by VJR Associates</span>
+        </div>
+      </div>
+      <p class="footer-tagline">"Made with Heart, Wrapped in Soul"</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#products">Gifts</a>
+        <a href="#about">Story</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Soul Script. All Rights Reserved.<br/>
+        Made with Heart, Wrapped in Soul · A Brand by <strong>VJR ASSOCIATES</strong></p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       CART DRAWER
+  ═══════════════════════════════════════════ -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2>Your Cart <span class="cart-header-count" id="cartHeaderCount">0 items</span></h2>
+      <button onclick="toggleCart()" class="cart-close">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <span>🛍️</span>
+        <p>Your cart is empty</p>
+        <a href="#products" onclick="toggleCart()" class="btn btn-primary ripple">Explore Gifts</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-full ripple" onclick="goToCheckout()">Proceed to Checkout →</button>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       CHECKOUT PAGE (hidden by default)
+  ═══════════════════════════════════════════ -->
+  <div class="page-overlay" id="checkoutPage">
+    <div class="page-container">
+      <button type="button" class="page-back ripple" onclick="closePage('checkoutPage')">← Back to Shop</button>
+      <div class="checkout-layout">
+        <!-- Order Summary -->
+        <div class="checkout-summary">
+          <h2 class="checkout-section-title">Order Summary</h2>
+          <div id="checkoutItems" class="checkout-items-list"></div>
+          <div class="checkout-total-row">
+            <span>Subtotal</span><span id="checkoutSubtotal">₹0</span>
+          </div>
+          <div class="checkout-total-row">
+            <span>Delivery</span><span class="free-tag">FREE</span>
+          </div>
+          <div class="checkout-total-row total-final">
+            <span>Total</span><strong id="checkoutFinalTotal">₹0</strong>
+          </div>
+        </div>
+
+        <!-- Checkout Form -->
+        <div class="checkout-form-wrap">
+          <h2 class="checkout-section-title">Delivery Details</h2>
+          <div class="checkout-form" id="checkoutForm">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="cName" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" id="cPhone" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+            <div class="form-group">
+              <label>Delivery Address *</label>
+              <textarea id="cAddress" placeholder="House no, Street, City, State, PIN" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+              <label>Email (Optional)</label>
+              <input type="email" id="cEmail" placeholder="your@email.com" />
+            </div>
+            <div class="form-group">
+              <label>Gift Message (Optional)</label>
+              <textarea id="cMessage" placeholder="Write a personal message for the recipient..." rows="2"></textarea>
+            </div>
+
+            <!-- Payment Section -->
+            <div class="payment-section">
+              <h3>Payment via UPI</h3>
+              <div class="upi-box">
+                <div class="upi-id-display">
+                  <p class="upi-label">UPI ID</p>
+                  <!-- ⚙️ EDIT: Replace with your UPI ID -->
+                  <p class="upi-value" id="upiId">soulscript@upi</p>
+                  <button type="button" class="copy-upi ripple" onclick="copyUPI()">Copy</button>
+                </div>
+                <!-- ⚙️ EDIT: Replace qr.png with your actual QR code image -->
+                <div class="qr-placeholder" id="qrCode">
+                  <div class="qr-mock">
+                    <div class="qr-inner">QR</div>
+                  </div>
+                  <p>Scan to Pay</p>
+                </div>
+              </div>
+              <div class="payment-instruction">
+                <span>📌</span>
+                <p>Complete payment via UPI and send screenshot on WhatsApp for order confirmation.</p>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-full ripple" onclick="placeOrder()">Place Order & Confirm →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       ORDER SUCCESS PAGE (hidden by default)
+  ═══════════════════════════════════════════ -->
+  <div class="page-overlay" id="successPage">
+    <div class="page-container success-container">
+      <div class="success-animation">
+        <div class="success-ring"></div>
+        <div class="success-check">✓</div>
+      </div>
+      <h1 class="success-title">Order Placed! 🎉</h1>
+      <p class="success-subtitle">Your order has been placed successfully!</p>
+      <div class="success-message-box">
+        <p>📸 Please send the UPI transaction screenshot on WhatsApp before our auto-reply confirmation is sent.</p>
+        <p>Once we receive your payment screenshot, you'll get delivery date and confirmation details via WhatsApp.</p>
+      </div>
+      <div class="success-order-id">
+        Order ID: <strong id="successOrderId">#SS-0001</strong>
+      </div>
+      <!-- ⚙️ EDIT: Replace with your WhatsApp number -->
+      <a id="waSuccessBtn" href="#" target="_blank" class="btn btn-whatsapp btn-full ripple">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Send Payment Screenshot on WhatsApp
+      </a>
+      <button type="button" class="btn btn-ghost btn-full" onclick="closePage('successPage'); closePage('checkoutPage')">Continue Shopping →</button>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+<button onclick="handleAddToCart(this)">
+  Add to Cart 🛒
+</button>
